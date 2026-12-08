@@ -1,3 +1,17 @@
+> [!WARNING]
+> **This repository is no longer maintained.**
+>
+> The Python SDK for `apcore-toolkit` has been migrated and consolidated into **[apstack/apcore-kit](https://github.com/apstack/apcore-kit)** (under [`python/src/apcore_kit/toolkit`](https://github.com/apstack/apcore-kit/tree/main/python/src/apcore_kit/toolkit)).
+>
+> This repository is kept for historical reference only and will not receive further updates, bug fixes, security patches, or releases. Please open all issues, discussions, and pull requests in the new repository.
+>
+> - **New repository:** [apstack/apcore-kit](https://github.com/apstack/apcore-kit)
+> - **Replacement package:** `pip install apcore-kit` (import from `apcore_kit.toolkit`)
+> - **Documentation:** [kit.apstack.org/toolkit/](https://kit.apstack.org/toolkit/)
+> - **Migration guide:** [Upgrade to the unified SDK](https://kit.apstack.org/migration/unified-sdk/)
+
+---
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/aiperceivable/apcore-toolkit/main/apcore-toolkit-logo.svg" alt="apcore-toolkit logo" width="200"/>
 </div>
